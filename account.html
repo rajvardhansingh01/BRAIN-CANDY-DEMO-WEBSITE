@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login | Brain Candy Gaming Lounge</title>
+  <meta name="description" content="Brain Candy - rent consoles and play your favourite games by the hour.">
+  <link rel="icon" href="logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=Anton&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="index.html" aria-label="Brain Candy home"><img src="logo.jpg" alt="">BRAIN CANDY</a>
+    <ul class="nav-links" id="nav-links"><li><a href="index.html">Home</a></li><li><a href="games.html">Games</a></li><li><a href="consoles.html">Consoles</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="offers.html">Offers & Rewards</a></li><li><a href="contact.html">Contact</a></li></ul>
+    <div class="nav-right">
+      <button class="icon-btn" id="search-toggle" aria-label="Search the website"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+      <a class="login-link" href="account.html">Login</a>
+      <a class="btn small" href="booking.html">Book Now</a>
+      <button class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+    </div>
+  </div>
+  <div class="search-box"><div class="container">
+    <label class="skip" for="site-search">Search</label>
+    <input id="site-search" type="search" placeholder="Search games, consoles, packages, offers..." autocomplete="off">
+    <div class="search-results" aria-live="polite"></div>
+  </div></div>
+</header>
+
+<main id="main">
+
+<section class="auth-page"><div class="card auth-card">
+  <a class="logo" href="index.html" style="color:var(--navy);margin-bottom:18px"><img src="logo.jpg" alt="">BRAIN CANDY</a>
+  <h3>Welcome back</h3><p class="demo-note" style="margin-top:12px">Practice form: nothing is saved and nobody is actually logged in.</p>
+  <form id="login-form" novalidate>
+    <div class="field"><label for="user">Email or username</label><input id="user" type="text" autocomplete="username"><span class="error" id="user-err"></span></div>
+    <div class="field"><label for="password">Password</label><div class="pw-wrap"><input id="password" type="password" autocomplete="current-password"><button type="button" id="toggle-pw">Show</button></div><span class="error" id="pw-err"></span></div>
+    <label style="display:flex;gap:8px;margin-bottom:16px"><input type="checkbox"> Remember me</label>
+    <button class="btn" type="submit" style="width:100%">Login</button>
+    <p id="login-msg" class="note" aria-live="polite"></p>
+  </form>
+  <div class="auth-links"><a href="#">Create account</a><a href="#">Forgot password?</a></div>
+  <p style="margin-top:16px"><a href="index.html" style="color:var(--blue)">&larr; Return to homepage</a></p>
+</div></section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><a class="logo" href="index.html"><img src="logo.jpg" alt="">BRAIN CANDY</a>
+      </div>
+    <div><h3>Explore</h3><ul><li><a href="games.html">Games</a></li><li><a href="consoles.html">Consoles</a></li><li><a href="pricing.html">Pricing</a></li></ul></div>
+    <div><h3>Play</h3><ul><li><a href="booking.html">Book a session</a></li><li><a href="offers.html">Offers &amp; Rewards</a></li><li><a href="account.html">Login</a></li></ul></div>
+    <div data-address-block><h3>Address</h3><p data-address></p></div>
+  </div>
+  <div class="container copyright">&copy; Brain Candy</div>
+</footer>
+
+<button class="to-top" aria-label="Back to top">&uarr;</button>
+<script src="script.js"></script>
+</body>
+</html>
